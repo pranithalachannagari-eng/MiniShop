@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Shop - Online Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>🛍️ Mini Shop</h1>
+        <div class="cart-icon">
+            🛒 Cart <span id="cartCount">0</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to Mini Shop</h2>
+        <p>Discover amazing products at great prices.</p>
+    </section>
+
+    <main class="shop-container">
+
+        <h2 class="section-title">Our Products</h2>
+
+        <div id="productContainer" class="product-grid"></div>
+
+        <section class="cart-section">
+
+            <h2>Your Shopping Cart</h2>
+
+            <div id="cartItems"></div>
+
+            <div class="cart-summary">
+                <h3>Items: <span id="itemCount">0</span></h3>
+
+                <h2>Total:
+                    <span id="cartTotal">₹0.00</span>
+                </h2>
+
+                <button id="checkoutBtn" class="checkout-btn">
+                    Proceed to Checkout
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Checkout Modal -->
+    <div id="checkoutModal" class="modal" hidden>
+
+        <div class="modal-content">
+
+            <button id="closeModal" class="close-btn"
+                aria-label="Close modal">×</button>
+
+            <h2>Checkout Preview</h2>
+
+            <div id="checkoutDetails"></div>
+
+            <h3 id="checkoutTotal"></h3>
+
+            <p class="note">
+                Demo checkout. No payment is collected.
+            </p>
+
+            <button id="confirmBtn" class="checkout-btn">
+                Confirm Demo Order
+            </button>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Mini Shop | Practice Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
